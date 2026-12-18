@@ -2,7 +2,11 @@
 <h3 align="center">Backend Developer · Python / Django · MongoDB & MySQL · Linux</h3>
 
 <p align="center">
-I design and ship back ends end to end: data model, authentication, multi-tenancy, tests, CI and deployment on Linux servers.
+I design and ship backends end to end: data model, authentication, multi-tenancy, tests, CI and deployment on Linux servers.
+</p>
+
+<p align="center">
+📂 <a href="https://chrisjsa.github.io/"><b>Portfolio and case studies: chrisjsa.github.io</b></a>
 </p>
 
 ---
@@ -20,11 +24,13 @@ I design and ship back ends end to end: data model, authentication, multi-tenanc
 - **Simple over clever:** plain functions, few layers, code that is easy to read and to hand over.
 
 ### Featured work
+My best work is private: the [portfolio](https://chrisjsa.github.io/) explains each system (problem, architecture, key decisions and their trade-offs).
+
 | Project | What it is | Stack |
 |---|---|---|
-| **Django API core** *(private)* | Base for production APIs: generic CRUD, auth (session/JWT/OTP), multi-tenancy, seeds, Postman QA flows generated from code, CI | Django 5.2, DRF, MongoDB, MySQL, Celery, Docker |
-| **Valet-parking back end** *(private)* | Tickets with a state machine, USD tariffs charged in several currencies, devices and cash-register shifts | Built on the core above |
-| **Algorithmic trading system** *(private)* | Deterministic multi-node engine, event-driven backtester, SQLite outbox synced idempotently to a central MongoDB, multi-arch Docker images | Python 3.14, pymongo, SQLite, uv, ruff, mypy, pytest |
+| [**Django API Core**](https://chrisjsa.github.io/cases/django-api-core/) *(private)* | Base for production APIs: generic CRUD, auth (session/JWT/OTP), multi-tenancy, seeds, Postman QA flows generated from code, CI | Django 5.2, DRF, MongoDB, MySQL, Celery, Docker |
+| [**Valet Parking Backend**](https://chrisjsa.github.io/cases/valet-parking-api/) *(private)* | Tickets with a state machine, USD tariffs charged in several currencies, devices and cash-register shifts | Built on the core above |
+| [**Deterministic Multi-node Trading System**](https://chrisjsa.github.io/cases/trading-system/) *(private)* | Deterministic multi-node engine, event-driven backtester, SQLite outbox synced idempotently to a central MongoDB, multi-arch Docker images | Python 3.14, pymongo, SQLite, uv, ruff, mypy, pytest |
 | [ion-identity-avalanche](https://github.com/Chrisjsa/ion-identity-avalanche) | Digital-identity smart contract on Avalanche with a Flask API | Solidity, Hardhat, Flask, web3.py |
 
 <h3 align="left">Languages</h3>
@@ -72,5 +78,6 @@ I design and ship back ends end to end: data model, authentication, multi-tenanc
 
 <h3 align="left">Connect with me</h3>
 <p align="left">
+<a href="https://chrisjsa.github.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-0B6E4F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/chrisjsa" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
