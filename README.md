@@ -26,7 +26,6 @@ I design and ship back ends end to end: data model, authentication, multi-tenanc
 | **Valet-parking back end** *(private)* | Tickets with a state machine, USD tariffs charged in several currencies, devices and cash-register shifts | Built on the core above |
 | **Algorithmic trading system** *(private)* | Deterministic multi-node engine, event-driven backtester, SQLite outbox synced idempotently to a central MongoDB, multi-arch Docker images | Python 3.14, pymongo, SQLite, uv, ruff, mypy, pytest |
 | [ion-identity-avalanche](https://github.com/Chrisjsa/ion-identity-avalanche) | Digital-identity smart contract on Avalanche with a Flask API | Solidity, Hardhat, Flask, web3.py |
-| [EasyMongoTransfer](https://github.com/Chrisjsa/EasyMongoTransfer) | Export and import MongoDB collections as JSON | Bash, MongoDB tools |
 
 <h3 align="left">Languages</h3>
 <p align="left">
