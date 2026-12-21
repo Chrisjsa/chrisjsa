@@ -31,6 +31,7 @@ My best work is private: the [portfolio](https://chrisjsa.github.io/) explains e
 | [**Django API Core**](https://chrisjsa.github.io/cases/django-api-core/) *(private)* | Base for production APIs: generic CRUD, auth (session/JWT/OTP), multi-tenancy, seeds, Postman QA flows generated from code, CI | Django 5.2, DRF, MongoDB, MySQL, Celery, Docker |
 | [**Valet Parking Backend**](https://chrisjsa.github.io/cases/valet-parking-api/) *(private)* | Tickets with a state machine, USD tariffs charged in several currencies, devices and cash-register shifts | Built on the core above |
 | [**Deterministic Multi-node Trading System**](https://chrisjsa.github.io/cases/trading-system/) *(private)* | Deterministic multi-node engine, event-driven backtester, SQLite outbox synced idempotently to a central MongoDB, multi-arch Docker images | Python 3.14, pymongo, SQLite, uv, ruff, mypy, pytest |
+| [sshelf](https://github.com/Chrisjsa/sshelf) | One menu for your shell scripts and SSH hosts: imports access scripts into `~/.ssh/config`, passwords in the desktop keyring, encrypted move to a new machine, `doctor` health check | Bash, fzf, gpg, bats, shellcheck, GitHub Actions |
 | [ion-identity-avalanche](https://github.com/Chrisjsa/ion-identity-avalanche) | Digital-identity smart contract on Avalanche with a Flask API | Solidity, Hardhat, Flask, web3.py |
 
 <h3 align="left">Languages</h3>
